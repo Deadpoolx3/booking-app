@@ -1,0 +1,9 @@
+// Your data model lives here. We will define these together.
+// Rough first sketch of the entities and how they relate:
+//
+//   User      — a provider (and later, clients)
+//   Service   — something bookable (e.g. "60-min consultation")
+//   Booking   — a client reserving a Service in a time slot
+//
+// Each Booking belongs to a Service; each Service belongs to a User.
+// We will translate this into real Prisma models step by step.
